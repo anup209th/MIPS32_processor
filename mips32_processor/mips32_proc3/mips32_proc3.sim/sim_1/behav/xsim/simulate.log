@@ -1,0 +1,8 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+==== MIPS32 Test Result ====
+$t1 (Reg[9])  =          0
+$t2 (Reg[10]) =          0
+$t0 (Reg[8])  =          0
+============================
+$finish called at time : 520 ns : File "C:/Users/anupt/vivado/mips32_proc2/mips32_proc2.srcs/sim_1/new/test_bench.v" Line 27
